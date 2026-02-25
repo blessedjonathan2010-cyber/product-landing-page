@@ -12,6 +12,7 @@ nav{
     justify-content: space-between;
     align-items: center;
     height: 12vh;
+    position: sticky;
 }
 .logo{
     color: white;
@@ -39,5 +40,49 @@ nav{
 
 li a:hover{
     color: #a78bfa;
-    transform:translateX( 2);
+    border-bottom: 2px solid white;
+}
+
+span{
+    color: #7c3aed;
+}
+
+.hero{
+    background: linear-gradient(135deg, #0f172a,#1e40af);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.hero-content{
+    max-width: 680px;
+    padding: 20px;
+}
+
+h1{
+    font-size: 52px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+p{
+    font-size: 18px;
+    opacity: 0.85;
+    margin-bottom: 36px;
+}
+
+.btn{
+    background: #7c3aed;
+    color: white;
+    padding: 14px 36px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn:hover{
+    background: #6d28d9;
 }
